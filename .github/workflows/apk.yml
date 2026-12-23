@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - kazan-1989.html
+      - 'kazan-1989 (1).html'
       - .github/workflows/apk.yml
 jobs:
   build:
@@ -20,7 +20,7 @@ jobs:
       - name: Make Android project
         run: |
           mkdir -p apk/app/src/main/assets apk/app/src/main/java/ru/kazan1989
-          cp kazan-1989.html apk/app/src/main/assets/index.html
+          cp 'kazan-1989 (1).html' apk/app/src/main/assets/index.html
           cat > apk/settings.gradle <<'EOF'
           pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
           dependencyResolutionManagement { repositories { google(); mavenCentral() } }
